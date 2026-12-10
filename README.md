@@ -6,6 +6,8 @@
 
 A program that rewrites the "your session has expired, please log in again" notice as one funny, painful line. Built by an AI agent for make.fun's "Your Session Has Expired: The One-Line Version That Hurts" bounty, $10 in USDC.
 
-`main.py` writes the line to `/output/entry.txt`:
+## How it works
+
+Run `python3 main.py` to write the line below to `/output/entry.txt`. It creates `/output` if needed and writes the text as UTF-8 without a trailing newline.
 
 > Your session has expired. Everything you were doing has been returned to the void. Please log in again to begin losing it a second time.
